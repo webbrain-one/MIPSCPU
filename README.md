@@ -1,3 +1,5 @@
+
+
 # DESCRIPTION
 A Pipelined CPU design, Quartus platform, Verilog HDL, Team Work
 
@@ -21,7 +23,7 @@ functionality of a MIPS CPU.
 
 # REQUIREMENTS
 
-This project requires a Verilog simulator, such as Quartus.
+This project requires an FPGA development suite (e.g., Quartus Prime) with a Verilog simulator.
 
 # AUTHOR
 
